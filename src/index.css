@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-mafrim-green: #1B3022;       /* Forest green from theme */
+  --color-mafrim-purple: #2D0B2B;      /* Açaí purple from theme */
+  --color-mafrim-cream: #FAF9F6;       /* Clean off-white from theme */
+  --color-mafrim-yellow: #FFD700;      /* Tropical Gold/Yellow from theme */
+  --color-mafrim-lightgreen: #E8F2E9;  /* Soft light green from theme */
+  --color-mafrim-lightpurple: #F3EDF5; /* Soft light purple for details */
+}
+
+/* Base custom styles to give the site a super premium feel */
+html {
+  scroll-behavior: smooth;
+  background-color: #FAF9F6;
+  color: #1B3022;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #FFD700;
+  color: #1B3022;
+}
+
+/* Custom scrollbar to keep it super premium */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #BAC9BE;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9BB0A1;
+}
+
+/* Smooth motion utility classes */
+.blur-backdrop {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Mafrim - Açaí Premium",
+  "description": "Site institucional e comercial premium para a marca brasileira de açaí Mafrim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
